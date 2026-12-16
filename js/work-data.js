@@ -41,6 +41,13 @@ const WORK_CATEGORIES = [
     description: "Editorial content, influencer collaborations, and social storytelling for lifestyle and hospitality brands.",
     coverImage: "images/cover-lifestyle-hospitality.jpg",
     coverVideo: "videos/cover-lifestyle-hospitality.mp4"
+  },
+  {
+    slug: "weddings",
+    name: "Weddings",
+    description: "Content created at the wedding, for the couple. Reels that hold onto the day so they can rewatch it for years.",
+    coverImage: "images/cover-weddings.jpg",
+    coverVideo: "videos/cover-weddings.mp4"
   }
 ];
 
@@ -297,6 +304,16 @@ const WORK_PROJECTS = [
     galleryImages: ["Valore Media- My Work all/Lifestyle & Influencer Marketing/myhotbod/Carousel/2.png", "Valore Media- My Work all/Lifestyle & Influencer Marketing/myhotbod/Carousel/3.png"], supportingVideos: ["Valore Media- My Work all/Lifestyle & Influencer Marketing/myhotbod/adjusted perreo pilates.mp4"],
     galleryLabel: "carousel",
     services: ["Content Creation", "Photography", "Filming", "Video Editing", "Carousel Design", "Social Strategy"]
+  },
+  // ── Weddings ──
+  {
+    slug: "wedding-day-reels", category: "weddings",
+    title: "wedding day reels", type: "wedding content creation",
+    description: "Filmed and edited reels at a wedding as the content creator, made for the couple to keep. Covers the bridal suite, the details, the first look and family moments, so they can rewatch the day for years.",
+    coverImage: "",
+    heroVideo: "Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding.MP4",
+    galleryImages: [], supportingVideos: ["Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding bridal suite no text.MP4", "Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding details.MP4", "Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding first look.MP4", "Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding family moments.MP4"],
+    services: ["Content Creation", "Video Editing"]
   }
 ];
 
