@@ -156,6 +156,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="proj-gallery-credit" id="galleryCredit"></p>
 
   <!-- ══ PREV / NEXT / BACK ══ -->
+  <div id="projCta" style="display:none;"><div class="wed-cta">
+  <p class="wed-cta-ey">planning your wedding?</p>
+  <h2 class="wed-cta-h">let's capture the little moments you'll want to relive forever.</h2>
+  <p class="wed-cta-p">Candid, personal wedding content for couples in Miami, Coral Gables, Broward and South Florida. Tell me about your day.</p>
+  <a href="index.html#ct-a" class="stmt-cta">inquire about wedding content creation →</a>
+</div></div>
+
   <div class="proj-nav" id="projNav"></div>
 </div>
 
@@ -181,6 +188,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   var cat = getCategory(project.category);
   document.title = project.title + ' · Valoré Media';
+  if(project.category === 'weddings'){
+    document.title = 'Wedding Content Creator in Miami · ' + project.title + ' · Valoré Media';
+    document.getElementById('projCta').style.display = 'block';
+  }
   document.getElementById('projType').textContent = project.type;
   document.getElementById('projTitle').textContent = project.title;
   var descHtml = project.description.replace(/@(\w+)/g, function(match, handle){

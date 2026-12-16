@@ -959,3 +959,12 @@ body.wm-open #cr .crlogo-light{opacity:0 !important;}
   .ccard-body-wrap{max-height:0;}
   .ccard.open .ccard-body-wrap{max-height:320px;}
 }
+
+/* ══ WEDDING INQUIRY CTA (category + project pages) ══ */
+.wed-cta{margin:0 var(--pad) 6rem;padding:4.5rem 2rem;background:var(--du);text-align:center;border-radius:2px;}
+.wed-cta-ey{font-family:var(--CG);font-style:italic;font-weight:300;font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--ta);margin-bottom:.9rem;}
+.wed-cta-h{font-family:var(--P);font-weight:800;font-size:clamp(1.5rem,2.8vw,2.3rem);letter-spacing:-.02em;line-height:1.15;text-transform:lowercase;margin-bottom:1rem;}
+.wed-cta-p{font-size:.9rem;line-height:2;color:rgba(0,0,0,.5);font-weight:300;max-width:30rem;margin:0 auto 2rem;}
+.wed-cta .stmt-cta{display:inline-flex;}
+.cat-local{font-family:var(--CG);font-style:italic;font-weight:300;font-size:1.05rem;color:var(--ta);margin-top:1rem;max-width:38rem;line-height:1.6;}
+@media(max-width:768px){.wed-cta{margin:0 var(--pad) 4rem;padding:3.2rem 1.4rem;}}

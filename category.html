@@ -102,10 +102,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="cat-eyebrow" id="catEyebrow">our work</p>
   <h1 class="cat-title" id="catTitle">Loading…</h1>
   <p class="cat-desc" id="catDesc"></p>
+  <p class="cat-local" id="catLocal" style="display:none;"></p>
 </div>
 
 <!-- ══ PROJECT GRID ══ -->
 <div class="cat-grid" id="catGrid"></div>
+<div id="catCta" style="display:none;"><div class="wed-cta">
+  <p class="wed-cta-ey">planning your wedding?</p>
+  <h2 class="wed-cta-h">let's capture the little moments you'll want to relive forever.</h2>
+  <p class="wed-cta-p">Candid, personal wedding content for couples in Miami, Coral Gables, Broward and South Florida. Tell me about your day.</p>
+  <a href="index.html#ct-a" class="stmt-cta">inquire about wedding content creation →</a>
+</div></div>
 <div class="cat-empty" id="catEmpty" style="display:none;">More projects coming soon.</div>
 
 <footer>
@@ -130,6 +137,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   }
 
   document.title = cat.name + ' · Valoré Media';
+  if(cat.slug === 'weddings'){
+    document.title = 'Wedding Content Creator in Miami, Coral Gables & Broward · Valoré Media';
+    var md = document.querySelector('meta[name="description"]');
+    if(md) md.setAttribute('content', 'Wedding content creator in Miami, Coral Gables, Miami Beach, Fort Lauderdale and Broward. Candid reels of the little moments couples get to relive forever. Inquire with Valoré Media.');
+    var loc = document.getElementById('catLocal');
+    loc.textContent = 'Wedding content creator for couples in Miami, Coral Gables, Miami Beach, Fort Lauderdale, Broward and South Florida.';
+    loc.style.display = 'block';
+    document.getElementById('catCta').style.display = 'block';
+  }
   document.getElementById('catTitle').textContent = cat.name;
   document.getElementById('catDesc').textContent = cat.description;
 

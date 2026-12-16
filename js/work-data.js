@@ -45,7 +45,7 @@ const WORK_CATEGORIES = [
   {
     slug: "weddings",
     name: "Weddings",
-    description: "Content created at the wedding, for the couple. Reels that hold onto the day so they can rewatch it for years.",
+    description: "Candid moments, quiet details, and the little things a couple gets to relive forever. Wedding content creation in Miami, Coral Gables, Broward and South Florida.",
     coverImage: "images/cover-weddings.jpg",
     coverVideo: "videos/cover-weddings.mp4"
   }
@@ -309,7 +309,7 @@ const WORK_PROJECTS = [
   {
     slug: "wedding-day-reels", category: "weddings",
     title: "wedding day reels", type: "wedding content creation",
-    description: "Filmed and edited reels at a wedding as the content creator, made for the couple to keep. Covers the bridal suite, the details, the first look and family moments, so they can rewatch the day for years.",
+    description: "Filmed and edited at the wedding as the content creator, for the couple to keep. The bridal suite, the details, the first look, the family moments, all the little things they get to relive for years.",
     coverImage: "",
     heroVideo: "Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding.MP4",
     galleryImages: [], supportingVideos: ["Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding bridal suite no text.MP4", "Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding details.MP4", "Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding first look.MP4", "Valore Media- My Work all/Wedding Content Creation/nicole + chris wedding family moments.MP4"],
