@@ -960,11 +960,10 @@ body.wm-open #cr .crlogo-light{opacity:0 !important;}
   .ccard.open .ccard-body-wrap{max-height:320px;}
 }
 
-/* ══ WEDDING INQUIRY CTA (category + project pages) ══ */
-.wed-cta{margin:0 var(--pad) 6rem;padding:4.5rem 2rem;background:var(--du);text-align:center;border-radius:2px;}
-.wed-cta-ey{font-family:var(--CG);font-style:italic;font-weight:300;font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--ta);margin-bottom:.9rem;}
-.wed-cta-h{font-family:var(--P);font-weight:800;font-size:clamp(1.5rem,2.8vw,2.3rem);letter-spacing:-.02em;line-height:1.15;text-transform:lowercase;margin-bottom:1rem;}
-.wed-cta-p{font-size:.9rem;line-height:2;color:rgba(0,0,0,.5);font-weight:300;max-width:30rem;margin:0 auto 2rem;}
-.wed-cta .stmt-cta{display:inline-flex;}
-.cat-local{font-family:var(--CG);font-style:italic;font-weight:300;font-size:1.05rem;color:var(--ta);margin-top:1rem;max-width:38rem;line-height:1.6;}
-@media(max-width:768px){.wed-cta{margin:0 var(--pad) 4rem;padding:3.2rem 1.4rem;}}
+
+/* ══ INQUIRY FORM: filters + note ══ */
+select.ctf{appearance:none;-webkit-appearance:none;border-radius:0;cursor:pointer;color:rgba(237,235,230,.55);font-style:italic;font-family:var(--CG);font-size:1rem;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23EDEBE6' stroke-opacity='.5' stroke-width='1.2'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right .2rem center;padding-right:1.6rem;}
+select.ctf:valid{color:var(--pa);font-style:normal;font-family:var(--P);font-size:.88rem;}
+select.ctf option{color:#0D0D0D;background:#EDEBE6;font-style:normal;font-family:var(--P);}
